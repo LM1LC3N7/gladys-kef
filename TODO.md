@@ -228,3 +228,4 @@ up to date at the end of every milestone.
   lists none for these categories). Store category `multimedia`.
 - No automatic search: no announced service is known for these speakers;
   `network_discovery` is not declared.
+- 2026-12-08 — Logo: permitted; header logo of https://www.kef.com/ (https://ca.kef.com/cdn/shop/files/img-KEF-logo_black.svg, copied as is to assets/logo.svg); https://ca.kef.com/pages/terms-and-conditions lists logos among the protected site content (no clause aimed at the marks themselves); no brand or press page found; holder NOT clearly readable (the terms say the site is operated by GP Acoustics Group and/or its affiliates, the footer says © KEF), so the notice says "their respective owner"; to confirm.

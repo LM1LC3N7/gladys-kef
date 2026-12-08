@@ -124,3 +124,5 @@ address. Nothing leaves your local network.
 - No automatic search on the network yet: type the addresses.
 - No equalizer, presets, playlists, repeat or shuffle.
 - Never tested with a real device: no real KEF speaker was tried.
+
+KEF and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by KEF.

@@ -56,3 +56,5 @@ the SDK and a fake KEF speaker on the loopback interface. See
 
 [Apache License 2.0](LICENSE). The KEF protocol logic is ported from
 pykefcontrol (MIT): see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+KEF and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by KEF.

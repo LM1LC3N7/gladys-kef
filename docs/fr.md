@@ -138,3 +138,5 @@ dernière lecture de chaque adresse. Rien ne quitte votre réseau local.
   lecture aléatoire.
 - Jamais testé avec un vrai appareil : aucune vraie enceinte KEF n'a été
   essayée.
+
+KEF et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec KEF ni approuvée par KEF.

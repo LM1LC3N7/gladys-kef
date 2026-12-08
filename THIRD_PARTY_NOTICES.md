@@ -42,3 +42,5 @@ SOFTWARE.
 The structure of the app, the `/data` store, the handler wiring, the volume
 cap and the command rules follow integrations of the same author, under the
 Apache License 2.0 of this repository.
+
+KEF and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by KEF.
